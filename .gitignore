@@ -1,0 +1,14 @@
+# Allowlist: ignore everything, then re-include only code, templates and docs.
+# Personal data (jobs.json, profile.json, resume*, applications/, data/, logs/,
+# progress.md, outreach logs, dashboard.html) never leaves this machine.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/profile.example.json
+!/launchd/
+!/pipeline/
+/pipeline/__pycache__/
+/pipeline/graphify-out/
+.DS_Store
+*.pyc

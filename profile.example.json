@@ -1,0 +1,64 @@
+{
+  "name": "Alex Rivera",
+  "email": "alex.rivera@example.edu",
+  "phone": "555-010-0199",
+  "location": "Los Angeles, CA",
+  "github": "https://github.com/alex-rivera",
+  "linkedin": "https://linkedin.com/in/alex-rivera",
+  "portfolio": "https://alex-rivera.example.com",
+  "work_authorization": "US citizen (no sponsorship needed)",
+  "education": [
+    {
+      "school": "Example State University",
+      "degree": "B.S. Computer Science",
+      "location": "Los Angeles, CA",
+      "graduation": "June 2029",
+      "gpa": null,
+      "gpa_note": "No GPA listed on resume"
+    }
+  ],
+  "graduation_date": "June 2029",
+  "class_standing_summer_2027": "Rising second-year",
+  "awards": ["Dean's List"],
+  "experience": [
+    {
+      "org": "Campus Dev Club",
+      "role": "Software Developer",
+      "location": "Los Angeles, CA",
+      "dates": "Sep 2026 - Present",
+      "bullets": [
+        "Built a React and Django course-planning app used by 1,000+ students.",
+        "Wrote and documented REST APIs backed by PostgreSQL.",
+        "Reviewed pull requests and fixed production bugs."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Budget Tracker",
+      "role": "Full-Stack Developer",
+      "dates": "Summer 2026",
+      "bullets": [
+        "Built a CRUD web app in React and Spring Boot with 50+ automated tests."
+      ]
+    }
+  ],
+  "leadership": [],
+  "skills": {
+    "languages": ["Python", "Java", "JavaScript", "SQL"],
+    "frameworks": ["React", "Django", "Spring Boot"],
+    "tools": ["Git", "Docker", "PostgreSQL"],
+    "ml": ["Pandas", "NumPy"],
+    "concepts": ["REST APIs", "data structures", "algorithms", "automated testing"],
+    "light_exposure": ["TypeScript", "AWS"]
+  },
+  "organizations": [],
+  "languages_spoken": ["English"],
+  "search": {
+    "target": "Summer 2027 internships",
+    "roles": ["software engineering", "data analyst", "machine learning / AI engineer"],
+    "locations": ["Los Angeles", "Bay Area", "Remote"],
+    "dealbreakers": ["3+ years of experience required"]
+  },
+  "resume_sha256": null
+}
